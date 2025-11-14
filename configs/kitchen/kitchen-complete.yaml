@@ -1,0 +1,15 @@
+env_name: kitchen-complete-v0
+seed: 19636
+epochs: 50
+iterations: 20000
+evals: 10
+beta: 50.0
+theta: 10.0
+decay: 0.99
+decay_freq: 20000
+num_critics: 5
+device: cuda:0
+save_dir: ktsave
+use_min: true
+use_dropout: true
+dropout_p: 0.1
