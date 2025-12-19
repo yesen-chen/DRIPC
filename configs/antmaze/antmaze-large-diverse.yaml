@@ -1,0 +1,15 @@
+env_name: antmaze-large-diverse-v2
+seed: 999
+epochs: 50
+iterations: 20000
+evals: 100
+beta: 0.01
+theta: 200
+decay: 0.99
+decay_freq: 30000
+num_critics: 5
+device: cuda:0
+save_dir: antlogs
+use_min: false
+use_dropout: false
+dropout_p: 0.0 

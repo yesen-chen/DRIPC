@@ -1,0 +1,15 @@
+env_name: walker2d-random-v2
+seed: 19636
+epochs: 100
+iterations: 10000
+evals: 10
+beta: 0.4 #0.01
+theta: 1 #100.0
+decay: 0.99
+decay_freq: 20000
+num_critics: 10
+device: cuda:0
+save_dir: logs
+use_min: true
+use_dropout: false
+dropout_p: 0.0 
